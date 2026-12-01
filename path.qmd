@@ -1,0 +1,195 @@
+---
+pagetitle: "My Path | Lizzy Yu"
+description: "From desert bacteria to jewelry: one economist's path through data."
+include-before-body: _partials/nav.html   # top menu
+---
+
+```{=html}
+<section id="path" class="first">
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; Home</a>
+    <h1 style="margin-top:14px">My path</h1>
+    <p class="section-intro">My path has taken me from desert bacteria to lab budgets, beef markets, advertising, car insurance, crypto and jewelry. Here are eight questions I've chased along the way.</p>
+
+    <div class="path">
+
+      <div class="chapter" id="ch-desert">
+        <div class="yr"><b>2015&ndash;2017</b>Pharmacy, microbiology and immunology</div>
+        <div>
+          <h3>What can survive radiation in the Taklimakan Desert, and how do we fight a toxic E. coli?</h3>
+          <p class="where">B.S. in Pharmacy and Microbiology, then M.S. in Medical Sciences at Texas A&amp;M</p>
+          <p class="story">I started in pharmacy and microbiology. My first paper went looking for bacteria that can survive ionizing radiation in one of the driest deserts on Earth, and documented how diverse they are. At Texas A&amp;M I moved into immunology, working with monoclonal antibodies in vaccine research, and my master's thesis focused on a non-antibody therapy for STEC, a toxin-producing E. coli infection. It all taught me the habit I still rely on: collect carefully, then let the data speak.</p>
+          <div class="chips"><span>Microbiology</span><span>Immunology</span><span>Lab research</span></div>
+        </div>
+        <div class="side">
+          <span class="lbl">Research</span>
+          <div><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:u5HHmVD_uO8C">Diversity of ionizing radiation-resistant bacteria obtained from the Taklimakan Desert</a><br><i>Journal of Basic Microbiology</i>, 2015. First author, cited 70+ times. Undergraduate research.</div>
+          <div>M.S. thesis: a non-antibody therapy for STEC infection<br>Texas A&amp;M, 2017</div>
+        </div>
+      </div>
+
+      <div class="chapter" id="ch-lab">
+        <div class="yr"><b>2017&ndash;2021</b>Ph.D., Texas A&amp;M</div>
+        <div>
+          <h3>How does a lab that only breaks even find $80,000 a year?</h3>
+          <p class="where">Ph.D. in Agricultural Economics, Texas A&amp;M University</p>
+          <p class="story">I moved from the lab bench to the lab's budget. For a medical lab that was only breaking even, I built a mixed-integer optimization model for its perishable inventory and machine scheduling, and found over $80,000 a year in potential profit.</p>
+          <div class="chips"><span>Optimization</span><span>Mixed-integer programming</span><span>GAMS</span></div>
+        </div>
+        <div class="side">
+          <span class="lbl">Papers</span>
+          <div><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:u-x6o8ySG0sC">A case study approach to high-containment laboratory workflows</a><br><i>Revue Scientifique et Technique</i>, 2020</div>
+          <div><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:d1gkVwhDpl0C">Dissertation</a><br>Texas A&amp;M, 2021. Advisor: Bruce A. McCarl</div>
+        </div>
+      </div>
+
+      <div class="chapter" id="ch-beef">
+        <div class="yr"><b>2017&ndash;2021</b>Ph.D., Texas A&amp;M</div>
+        <div>
+          <h3>Who pays more for grass-fed beef, and how big can that market get?</h3>
+          <p class="where">Ph.D. dissertation, second half</p>
+          <p class="story">The other half of my dissertation was about shoppers. With Nielsen household panel data, I modeled demand for organic beef, milk and eggs, and forecast how far grass-fed beef could grow and what price premium it could hold. This is where I became an economist: people's choices, measured.</p>
+          <div class="chips"><span>Demand models</span><span>Panel data</span><span>Forecasting</span></div>
+        </div>
+        <div class="side">
+          <span class="lbl">Paper</span>
+          <div><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:d1gkVwhDpl0C">Case Studies on Medical Laboratory Decision Optimization and Grass-fed Beef Market Penetration</a><br>Ph.D. dissertation, 2021</div>
+        </div>
+      </div>
+
+      <div class="chapter" id="ch-nationwide">
+        <div class="yr"><b>2020&ndash;2022</b>Nationwide</div>
+        <div>
+          <h3>What does the way you drive say about your car insurance?</h3>
+          <p class="where">Data Scientist, Nationwide Mutual Insurance, Columbus, OH</p>
+          <p class="story">I engineered driving-behavior features from telematics data for auto pricing models, work that also supported Ohio's distracted-driving bill. I also helped build the machine learning platform that took models to production, and trained 150 data scientists to use it.</p>
+          <div class="chips"><span>Telematics</span><span>PySpark</span><span>SageMaker</span><span>Kubeflow</span></div>
+        </div>
+        <div class="side">
+          <span class="lbl">Along the way</span>
+          <div>M.S. in Computer Science, Georgia Tech, 2023</div>
+        </div>
+      </div>
+
+      <div class="chapter" id="ch-nielsen">
+        <div class="yr"><b>2022&ndash;2024</b>Nielsen</div>
+        <div>
+          <h3>Did that ad actually work?</h3>
+          <p class="where">Senior Data Scientist, Global Data Science Team, Nielsen</p>
+          <p class="story">Marketing mix models tell brands which ads drive sales. I built and deployed the seasonality model behind them for 30+ global clients, and when deployed models drifted, I diagnosed why and fixed them so the answers held up.</p>
+          <div class="chips"><span>Marketing mix models</span><span>Time series</span><span>Ridge regression</span></div>
+        </div>
+        <div class="side">
+          <span class="lbl">Lesson</span>
+          <div>A model is only useful if it still works on next month's data.</div>
+        </div>
+      </div>
+
+      <div class="chapter" id="ch-research">
+        <div class="yr"><b>2026</b>Research collaborations</div>
+        <div>
+          <h3>How should a company say sorry, and why would a brand destroy its own clothes?</h3>
+          <p class="where">Marketing, finance and engineering research with co-authors</p>
+          <p class="story">Back to research on how people react. Four experiments on how a company's message after an accident shapes consumers' response won a Best Paper Award. An event study asks how the stock market reacts when a fashion brand disposes of unsold inventory, for the brand and for its rivals. And on the engineering side: can a single sensor tell whether a structure is damaged?</p>
+          <div class="chips"><span>Experiments</span><span>Event studies</span><span>Sensor data</span></div>
+        </div>
+        <div class="side">
+          <span class="lbl">Papers</span>
+          <div><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:2osOgNQ5qMEC">Corporate Accidents: Communicating Recovery</a><br>MMA Spring Conference, 2026<br><span class="award">Best Paper Award</span></div>
+          <div><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:9yKSN-GCB0IC">When Brand Protection Leads to Brand Crisis: The Case of Disposable Fashion</a><br>AMTP Conference, 2026</div>
+          <div>Single-Sensor FBG Strain Response for Structural Damage Assessment Under Various Wind-Loading Conditions<br>IEEE MetroCon 2026, accepted</div>
+        </div>
+      </div>
+
+      <div class="chapter" id="ch-crypto">
+        <div class="yr"><b>2025&ndash;2026</b>Crypto research</div>
+        <div>
+          <h3>Can Google searches predict Coinbase's earnings?</h3>
+          <p class="where">Independent research</p>
+          <p class="story">Crypto is a live experiment in investor behavior. I'm studying what drives returns across thousands of coins, and on the side I tested whether public data can estimate Coinbase's revenue weeks before it reports. It roughly halved the error of a naive guess, and taught me as much from what didn't work.</p>
+          <div class="chips"><span>Nowcasting</span><span>Backtesting</span><span>Machine learning</span></div>
+          <a class="more-link" href="projects/coinbase-nowcast.html">Read the Coinbase write-up &rarr;</a>
+        </div>
+        <div class="side">
+          <span class="lbl">Work in progress</span>
+          <div>What drives returns across cryptocurrencies<br>Working paper</div>
+        </div>
+      </div>
+
+      <div class="chapter" id="ch-astra">
+        <div class="yr"><b>2026&ndash;now</b>Astra</div>
+        <div>
+          <h3>Can data help people choose jewelry?</h3>
+          <p class="where">Founding Data Scientist, <a href="https://www.linkedin.com/company/astra-jewelry-intelligence/">Astra Jewelry Intelligence</a>, New York</p>
+          <p class="story">Jewelry has always been sold face to face, on instinct and trust. After becoming a GIA Graduate Gemologist, I joined an AI-powered jewelry startup to bring data into that world: using customer reviews and AI tools to understand what people want, and building an LLM shopping assistant with a framework to test whether its answers can be trusted.</p>
+          <div class="chips"><span>LLMs</span><span>RAG</span><span>LLM evaluation</span><span>Topic modeling</span></div>
+        </div>
+        <div class="side">
+          <span class="lbl">Credentials</span>
+          <div>GIA Graduate Gemologist and Jewelry Designer, 2025&ndash;2026</div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="pub-more">Peer reviewer for 40+ papers &middot; Full publication list on <a href="https://scholar.google.com/citations?hl=en&amp;user=v8j3iEwAAAAJ">Google Scholar &rarr;</a></p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="section-intro">Consumer and market behavior, measured carefully: crisis communication, firm news and investor reactions, and statistical methods for sensor data.</p>
+
+    <div class="pubs">
+      <article class="pub featured">
+        <div class="pub-meta"><span class="award">Best Paper Award</span><span>2026</span></div>
+        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:2osOgNQ5qMEC">Corporate Accidents: Communicating Recovery</a></h3>
+        <p class="authors">Priya Rangaswamy and <b>Lizhihan Yu</b></p>
+        <p class="venue">Marketing Management Association Spring Conference, 2026</p>
+        <p class="plain">Four experiments on how a company's messaging after an accident shapes how consumers respond.</p>
+      </article>
+
+      <article class="pub">
+        <div class="pub-meta"><span class="status">Presented</span><span>2026</span></div>
+        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:9yKSN-GCB0IC">When Brand Protection Leads to Brand Crisis: The Case of Disposable Fashion</a></h3>
+        <p class="authors">Priya Rangaswamy, R. Daraboina and <b>Lizhihan Yu</b></p>
+        <p class="venue">AMTP Conference, 2026</p>
+        <p class="plain">An event study of how the stock market reacts when a fashion brand is reported to dispose of unsold inventory, for the brand itself and for its rivals.</p>
+      </article>
+
+      <article class="pub">
+        <div class="pub-meta"><span class="status">Accepted</span><span>2026</span></div>
+        <h3>Single-Sensor FBG Strain Response for Structural Damage Assessment Under Various Wind-Loading Conditions</h3>
+        <p class="authors">Co-authored with collaborators; full author list at publication</p>
+        <p class="venue">IEEE MetroCon 2026</p>
+        <p class="plain">Using the strain response from a single fiber Bragg grating (FBG) sensor to assess structural damage under different wind loads.</p>
+      </article>
+
+      <article class="pub">
+        <div class="pub-meta"><span class="status">Working paper</span></div>
+        <h3>What drives returns across cryptocurrencies</h3>
+        <p class="plain">A large daily panel of coins, machine learning models and event studies, with careful checks for survivorship bias and data quality.</p>
+      </article>
+    </div>
+
+    <h3 class="subhead">Dissertation</h3>
+    <ul class="biblio">
+      <li><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:d1gkVwhDpl0C">Case Studies on Medical Laboratory Decision Optimization and Grass-fed Beef Market Penetration</a>. <b>Lizhihan Yu</b> (advisor: Bruce A. McCarl). Ph.D. dissertation, Texas A&amp;M University, 2021.</li>
+    </ul>
+
+    <h3 class="subhead">Earlier research</h3>
+    <ul class="biblio">
+      <li><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:u-x6o8ySG0sC">A case study approach to high-containment laboratory workflows promoting sustainability, networking and innovation</a>. C. L. Hunt, <b>L. Yu</b>, M. Cochran, J. C. Liu, B. McCarl, C. D. Johnson, M. Brun, et al. <i>Revue Scientifique et Technique (OIE)</i> 39(3), 2020.</li>
+      <li><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:u5HHmVD_uO8C">Diversity of ionizing radiation-resistant bacteria obtained from the Taklimakan Desert</a>. <b>Lizhihan Yu</b>, X. S. Luo, M. Liu and Q. Huang. <i>Journal of Basic Microbiology</i> 55(1), 135&ndash;140, 2015. Cited 70+ times.</li>
+    </ul>
+
+    <p class="pub-more">Full list of publications on <a href="https://scholar.google.com/citations?hl=en&amp;user=v8j3iEwAAAAJ">Google Scholar &rarr;</a></p>
+
+    <h3 class="subhead">Service</h3>
+    <ul class="list">
+      <li><span>Peer reviewer for 40+ papers</span><span></span></li>
+    </ul>
+  </div>
+</section>
+```

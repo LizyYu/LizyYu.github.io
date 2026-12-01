@@ -1,0 +1,155 @@
+---
+pagetitle: "Lizzy Yu | Economist and Data Scientist"
+description: "Lizhihan (Lizzy) Yu, economist turned data scientist in New York. I study how people make choices and build models that put the answers to work."
+include-before-body: _partials/nav.html   # top menu
+---
+
+<!-- Homepage. Edit the text inside the HTML below; the layout comes from assets/style.css. -->
+
+```{=html}
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">New York</p>
+      <h1>Lizhihan (Lizzy) Yu</h1>
+      <p class="role">Senior Data Scientist &middot; Applied Researcher</p>
+      <p class="lead">I build statistical models, production ML systems, and AI applications that turn complex problems into practical solutions.</p>
+      <p class="sub">Ph.D. in agricultural economics, M.S. in computer science. Now the founding data scientist at an AI-powered jewelry startup; before that, statistical modeling at Nielsen and production machine learning at Nationwide.</p>
+      <div class="btns">
+        <a class="btn primary" href="#work">Explore work</a>
+        <a class="btn" href="assets/Lizhihan_Yu_Resume.pdf">Resume</a>
+        <a class="btn" href="https://github.com/{{< var github >}}">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/lizhihan-yu">LinkedIn</a>
+      </div>
+    </div>
+    <svg class="hero-gem" viewBox="0 0 64 64" role="img" aria-label="A cut gemstone">
+      <polygon points="16,8 48,8 60,24 32,58 4,24" fill="var(--gem-3)"/>
+      <polygon points="16,8 24,24 4,24" fill="var(--gem-2)"/>
+      <polygon points="16,8 48,8 40,24 24,24" fill="var(--gem-1)"/>
+      <polygon points="48,8 60,24 40,24" fill="var(--gem-2)"/>
+      <polygon points="4,24 24,24 32,58" fill="var(--gem-4)"/>
+      <polygon points="24,24 40,24 32,58" fill="var(--gem-3)"/>
+      <polygon points="40,24 60,24 32,58" fill="var(--gem-5)"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="stats three">
+      <div><b>30+</b><span>global clients using my seasonality model<br><em>Marketing mix modeling &middot; Nielsen</em></span></div>
+      <div><b>150</b><span>data scientists trained on the ML platform<br><em>Production ML &middot; Nationwide</em></span></div>
+      <div><b>Best Paper</b><span>Award for consumer research, 2026<br><em>Marketing Management Association</em></span></div>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="section-intro">Selected work in statistical modeling, machine learning, and AI systems.</p>
+    <div class="cards four">
+      <a class="card work" href="path.html#ch-nielsen">
+        <span class="org-tag">Nielsen</span>
+        <h3>Marketing Mix Modeling</h3>
+        <p>A generalized seasonality model behind marketing mix models for 30+ global clients, plus diagnostics that kept deployed models accurate.</p>
+        <p class="result">16% lower RMSE after model fixes</p>
+        <div class="chips"><span>Time series</span><span>Log-linear models</span><span>Ridge regression</span></div>
+      </a>
+      <a class="card work" href="path.html#ch-astra">
+        <span class="org-tag">Astra</span>
+        <h3>LLM Systems and Evaluation</h3>
+        <p>An LLM shopping assistant with retrieval, a state-machine agentic workflow, and an offline framework to test whether its answers can be trusted.</p>
+        <p class="result">Beta generated its first sales leads</p>
+        <div class="chips"><span>RAG</span><span>Agentic workflow</span><span>Offline evaluation</span></div>
+      </a>
+      <a class="card work" href="path.html#ch-nationwide">
+        <span class="org-tag">Nationwide</span>
+        <h3>Production ML</h3>
+        <p>CI/CD pipelines for machine learning on AWS, telematics features for auto pricing, and forecasting models in production.</p>
+        <p class="result">52% faster data processing</p>
+        <div class="chips"><span>MLOps</span><span>SageMaker</span><span>Kubeflow</span><span>PySpark</span></div>
+      </a>
+      <a class="card work" href="path.html#ch-lab">
+        <span class="org-tag">Texas A&amp;M</span>
+        <h3>Mathematical Optimization</h3>
+        <p>A multi-objective mixed-integer model for a medical lab's perishable inventory and machine scheduling.</p>
+        <p class="result">$80K potential annual profit, model estimate</p>
+        <div class="chips"><span>Mixed-integer programming</span><span>GAMS</span><span>Scheduling</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Independent projects</h2>
+    <p class="section-intro">Self-directed research and experiments, with code and analysis I can share in full.</p>
+    <div class="cards">
+      <a class="card work proj" href="projects/coinbase-nowcast.html">
+        <span class="org-tag">01 &middot; Forecasting</span>
+        <h3>Can we forecast Coinbase's revenue before earnings are released?</h3>
+        <span class="proj-name">Coinbase Revenue Nowcast</span>
+        <p>Public market data, Google Trends and historical backtests, used to estimate quarterly revenue weeks before it is reported.</p>
+        <p class="result">Error cut from 48% to 17% vs. a naive baseline</p>
+        <div class="chips"><span>Forecasting</span><span>Backtesting</span><span>Alternative data</span></div>
+        <span class="more">Read the write-up &rarr;</span>
+      </a>
+      <div class="card proj">
+        <span class="org-tag">02 &middot; Empirical research</span>
+        <h3>What drives returns across cryptocurrencies?</h3>
+        <span class="proj-name">Cryptocurrency Market Research</span>
+        <p>A daily panel of thousands of coins, machine learning models and event studies, testing which factors relate to returns, with careful checks for survivorship bias.</p>
+        <div class="chips"><span>Panel data</span><span>Machine learning</span><span>Empirical finance</span></div>
+        <span class="status-line"><span class="status">Working paper</span></span>
+      </div>
+      <div class="card proj">
+        <span class="org-tag">03 &middot; LLM evaluation</span>
+        <h3>Can an LLM answer analytical questions by writing SQL?</h3>
+        <span class="proj-name">Text-to-SQL Evaluation</span>
+        <p>On synthetic health claims data, measuring the execution accuracy of LLM-generated SQL, with confidence intervals and a structured error analysis.</p>
+        <div class="chips"><span>LLM evaluation</span><span>SQL</span><span>Statistical validation</span></div>
+        <span class="status-line"><span class="status">In progress</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research-short">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="section-intro">Consumer behavior, firm news and markets, and statistical methods, with co-authors across marketing, finance and engineering.</p>
+    <ul class="biblio">
+      <li><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:2osOgNQ5qMEC">Corporate Accidents: Communicating Recovery</a>. MMA Spring Conference, 2026. <span class="award">Best Paper Award</span></li>
+      <li><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=v8j3iEwAAAAJ&amp;citation_for_view=v8j3iEwAAAAJ:9yKSN-GCB0IC">When Brand Protection Leads to Brand Crisis: The Case of Disposable Fashion</a>. AMTP Conference, 2026.</li>
+      <li>Single-Sensor FBG Strain Response for Structural Damage Assessment Under Various Wind-Loading Conditions. IEEE MetroCon 2026, accepted.</li>
+    </ul>
+    <p class="pub-more"><a href="path.html#research">All research and publications &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://scholar.google.com/citations?hl=en&amp;user=v8j3iEwAAAAJ">Google Scholar</a> &nbsp;&middot;&nbsp; Peer reviewer for 40+ papers</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <h2>About</h2>
+      <p>I'm an economist by training and a data scientist by trade. Whatever the subject, I care about the same things: asking a clear question, measuring carefully, and building models that hold up in the real world.</p>
+      <h3 class="subhead">Beyond work</h3>
+      <p>Jewelry is my long-time love. Off screen, you'll find me at hot yoga or Pilates, or planning the next trip.</p>
+      <div class="travel">
+```
+
+{{< include _partials/travel-map.md >}}
+
+```{=html}
+<p class="travel-line">&#9992;&#65039; 16 countries and territories so far, from France, Italy and Japan to Brazil, Mexico and the Caribbean. Ask me about any of them.</p>
+      </div>
+    </div>
+    <div>
+      <h3 class="subhead" style="margin-top:10px">Education</h3>
+      <ul class="list">
+        <li><span>Ph.D., Agricultural Economics (Applied Market Analysis)<br><small>Texas A&amp;M University &middot; Certificate in Applied Statistics</small></span><span>2021</span></li>
+        <li><span>M.S., Computer Science<br><small>Georgia Institute of Technology</small></span><span>2023</span></li>
+        <li><span>M.S., Medical Sciences<br><small>Texas A&amp;M University &middot; Thesis: a non-antibody therapy for STEC infection</small></span><span>2017</span></li>
+        <li><span>Graduate Gemologist and Jewelry Designer<br><small>Gemological Institute of America</small></span><span>2025, 2026</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+```

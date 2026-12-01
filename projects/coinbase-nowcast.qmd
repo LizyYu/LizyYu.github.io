@@ -1,0 +1,108 @@
+---
+pagetitle: "Coinbase Revenue Nowcast | Lizzy Yu"
+description: "Estimating Coinbase's quarterly transaction revenue at quarter end, using only data available at the time."
+---
+
+:::: {.wrap .article}
+
+<a class="back" href="../index.html#projects">&larr; All projects</a>
+
+[Coinbase Revenue Nowcast]{.eyebrow style="display:block;margin-top:18px"}
+
+<h1 style="margin-top:0">Can Google searches predict Coinbase's earnings?</h1>
+
+::: lead
+Coinbase reports earnings five to six weeks after each quarter ends. Using only data available on the last day of the quarter, how well can we estimate that quarter's transaction revenue?
+:::
+
+```{=html}
+<div class="summary">
+  <div><b>Type</b><span>Independent project</span></div>
+  <div><b>Year</b><span>2026</span></div>
+  <div><b>Methods</b><span>Nowcasting, backtesting, regression</span></div>
+  <div><b>Data</b><span>Market data, SEC filings, Google Trends</span></div>
+</div>
+
+<div class="keynums">
+  <div class="keynum"><b>48% &rarr; 17%</b><span>Mean absolute percentage error vs. a naive baseline, 16 backtest quarters (2021&ndash;2024)</span></div>
+  <div class="keynum"><b>31% &rarr; 18%</b><span>Same comparison on 2025, held out until the model was fixed</span></div>
+  <div class="keynum"><b>36% &rarr; 14%</b><span>Retail share of trading volume, the main driver of revenue swings</span></div>
+</div>
+```
+
+::: prose
+## The question
+
+Transaction revenue is Coinbase's largest revenue line, and the market only learns the number weeks after the quarter closes. If public data can estimate it at quarter end, that is an early read on the business. The constraint is strict: every input must have been available on the day the estimate is made.
+
+## Data
+
+- **Crypto market data** from CoinMarketCap: daily price, volume and market cap, aggregated to quarters. I tracked the top 10 coins by trailing 30-day median market cap, excluding stablecoins and wrapped or staked tokens.
+- **Coinbase reported figures** from SEC shareholder letters, 2020Q4 to 2025Q4: retail and institutional volume and revenue, cross-checked across letters.
+- **Google Trends** search interest for "coinbase" in the U.S., averaged to quarters.
+
+## Approach
+
+- **Point-in-time design.** Market data runs through the current quarter. Coinbase's own numbers are only used through the previous quarter, and all parameters are estimated on past data only.
+- **Two pillars.** Retail and institutional revenue behave differently, so I estimate them separately: retail activity from Google Trends, institutional activity from market volume.
+- **Honest evaluation.** 2021 to 2024 is a rolling backtest. 2025 was held out, and I fixed the model before scoring it.
+
+## Results
+:::
+
+```{=html}
+<div class="chart">
+  <h4>Backtest, 2021&ndash;2024 (16 quarters)</h4>
+  <p class="note">Mean absolute percentage error. Lower is better.</p>
+  <div class="bar"><span class="label">Naive: last quarter's revenue</span><span class="track"><span class="fill" style="width:95.8%;display:block"></span></span><span class="val">47.9%</span></div>
+  <div class="bar"><span class="label">Top-10 coin volume growth</span><span class="track"><span class="fill" style="width:63.4%;display:block"></span></span><span class="val">31.7%</span></div>
+  <div class="bar"><span class="label">Regression (10-quarter window)</span><span class="track"><span class="fill" style="width:55%;display:block"></span></span><span class="val">27.5%</span></div>
+  <div class="bar"><span class="label">All non-stablecoin volume growth</span><span class="track"><span class="fill" style="width:50.6%;display:block"></span></span><span class="val">25.3%</span></div>
+  <div class="bar best"><span class="label">Two-pillar model</span><span class="track"><span class="fill" style="width:33%;display:block"></span></span><span class="val">16.5%</span></div>
+</div>
+
+<div class="chart">
+  <h4>2025 holdout (4 quarters)</h4>
+  <p class="note">Mean absolute percentage error. Lower is better.</p>
+  <div class="bar"><span class="label">Naive: last quarter's revenue</span><span class="track"><span class="fill" style="width:61%;display:block"></span></span><span class="val">30.5%</span></div>
+  <div class="bar"><span class="label">Regression</span><span class="track"><span class="fill" style="width:39%;display:block"></span></span><span class="val">19.5%</span></div>
+  <div class="bar best"><span class="label">Two-pillar model (main)</span><span class="track"><span class="fill" style="width:35.2%;display:block"></span></span><span class="val">17.6%</span></div>
+  <div class="bar"><span class="label">Two-pillar, market volume for both</span><span class="track"><span class="fill" style="width:33.4%;display:block"></span></span><span class="val">16.7%</span></div>
+</div>
+```
+
+::: prose
+The nowcast roughly halves the error of the naive baseline, in the backtest and on the held-out year.
+
+## What I learned
+
+- **Mix matters more than fees.** Revenue swings come mainly from the retail share of volume, which fell from 36% to 14%. The overall take rate fell from 46 to 22 basis points, but the retail fee rate itself did not fall, and was higher in bear markets.
+- **Structural breaks show up in the ratios.** After the Deribit acquisition, derivatives revenue appears in institutional revenue while reported volume is spot only, so the implied institutional fee rate jumped from 3.1 to 8.6 basis points.
+
+## What didn't work
+
+- **Google Trends lost its edge in 2025.** It was the strongest retail signal in the backtest but only tied the simpler model in 2025. In Q4 2025, searches fell 28% while retail volume fell only 5%: more of the trading came from existing users who don't need to search.
+- **Every model missed Q2 2025,** when Coinbase lost market share. Market-wide data can't see share shifts until they show up in the filings.
+
+## Data issues I caught
+
+- 446 coins had failed to download in the original dataset, including major coins such as XRP and XLM. I added the missing top coins back for this project.
+- Wrapped and staked tokens were sitting in the top 10, and some coins jumped into the top 10 for a single day because of bad market cap values.
+- One SEC letter table had shuffled columns, caught by cross-checking against other letters.
+
+::: callout
+After every fix, the conclusions held.
+:::
+
+## Limits and next steps
+
+- The sample is small: 16 backtest quarters and 4 holdout quarters, so small differences between the better models shouldn't be over-read.
+- Google Trends values are sampled, so historical values can differ from what was visible in real time.
+- Next, I'd add prediction intervals and a signal for market share, which is what every model missed in Q2 2025.
+
+## Code
+
+Code will be shared on GitHub soon.
+:::
+
+::::

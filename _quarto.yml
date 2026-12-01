@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages: publish the /docs folder
+  render:                   # only these pages become the website (README is not rendered)
+    - index.qmd
+    - path.qmd
+    - projects/*.qmd
+  resources:
+    - assets/               # resume PDF, gem icon, stylesheet
+    - .nojekyll
+
+website:
+  title: "Lizzy Yu"
+  favicon: assets/gem.svg
+  site-url: "https://lizyyu.github.io"
+  open-graph: true
+
+format:
+  html:
+    minimal: true           # use our own design (assets/style.css), not Quarto's default theme
+    css: assets/style.css
+    section-divs: false
+    toc: false
+    lang: en
+    include-after-body: _partials/footer.html

@@ -1,0 +1,4 @@
+# Pages inside projects/ use the nav with ../ links.
+format:
+  html:
+    include-before-body: ../_partials/nav-sub.html
